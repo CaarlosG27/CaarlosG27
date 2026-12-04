@@ -16,7 +16,7 @@
 <!--tech stack icons-->
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,css,html,js,mysql,git,github,eclipse,vscode,bash,linux,bootstrap&perline=12" />
+    <img src="https://skillicons.dev/icons?i=java,css,html,js,mysql,git,github,eclipse,vscode,bash,php,nodejs,py,docker,linux,bootstrap&perline=12" />
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 <!--tech stack icons-->
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cs,cpp,php,flutter,py,dart,dotnet,nodejs,docker,godot&perline=12" />
+    <img src="https://skillicons.dev/icons?i=c,cs,cpp,flutter,dart,dotnet,godot&perline=12" />
   </a>
 </p>
 
